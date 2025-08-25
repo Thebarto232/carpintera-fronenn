@@ -1,0 +1,93 @@
+* {
+  margin: 0; /* Remueve los márgenes predeterminados de todos los elementos */
+  padding: 0; /* Remueve el padding predeterminado de todos los elementos */
+  box-sizing: border-box; /* Cambia el modelo de caja para que padding y border se incluyan en el tamaño total de los elementos */
+}
+
+:root {
+  --color-primario: #007bff;
+  --color-secundario: #f8f9fa;
+  --color-error: #dc3545;
+  --color-texto: #212529;
+  --espaciado: 1rem;
+  --borde: 1px solid #ccc;
+  --radio: 5px;
+  --sombra: 0 0 10px rgba(0, 0, 0, 0.1);
+  --fuente: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.page {
+  font-family: var(--fuente);
+  background-color: var(--color-secundario);
+  margin: 0;
+  padding: var(--espaciado);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.page__main {
+  background-color: white;
+  padding: 2rem;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  width: 100%;
+  max-width: 400px;
+}
+
+.login__title {
+  font-size: 1.5rem;
+  margin-bottom: var(--espaciado);
+  text-align: center;
+  color: var(--color-texto);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado);
+}
+
+.form__group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form__label {
+  margin-bottom: 0.3rem;
+  font-weight: bold;
+  color: var(--color-texto);
+}
+
+.form__input {
+  padding: 0.5rem;
+  border: var(--borde);
+  border-radius: var(--radio);
+  font-size: 1rem;
+}
+
+.form__button {
+  padding: 0.6rem;
+  border: none;
+  border-radius: var(--radio);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form__button--primary {
+  background-color: var(--color-primario);
+  color: white;
+}
+
+.form__button--primary:hover {
+  background-color: #0056b3;
+}
+
+.form__error {
+  color: var(--color-error);
+  font-size: 0.9rem;
+  text-align: center;
+}
